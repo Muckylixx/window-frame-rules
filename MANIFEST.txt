@@ -1,0 +1,11 @@
+LICENSE
+README.md
+assets/icon.svg
+assets/screenshot.png
+configurator.py
+default-config.json
+extension/window-frame-rules@muckylixx/extension.js
+extension/window-frame-rules@muckylixx/metadata.json
+extension/window-frame-rules@muckylixx/stylesheet.css
+install.sh
+uninstall.sh

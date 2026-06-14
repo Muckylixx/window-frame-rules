@@ -1,0 +1,10 @@
+{
+    "uuid": "window-frame-rules@muckylixx",
+    "name": "Window Frame Rules",
+    "description": "Configurable colored window frames based on title, class, type and focus state.",
+    "version": "1.0.0",
+    "cinnamon-version": [
+        "6.4"
+    ],
+    "url": "https://github.com/muckylixx/window-frame-rules"
+}
